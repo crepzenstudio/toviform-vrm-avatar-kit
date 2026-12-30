@@ -6,17 +6,21 @@ A free, original toy-style avatar starter kit for creators who want to customize
 
 ## Download
 
-**[Free ToviForm Base 01 v1.0 kit](https://github.com/crepzenstudio/toviform-vrm-avatar-kit/raw/refs/heads/main/ToviForm-Base01-v1.0.zip)** (editable Blender models, VRM, recipes, script source and QA). Unzip before using.
+**[Free ToviForm Base 01 v1.0 kit](https://github.com/crepzenstudio/toviform-vrm-avatar-kit/releases/download/v1.0.0/ToviForm-Base01-v1.0.zip)** (editable Blender models, VRM, recipes, script source and QA). Unzip before using.
 
-![Actual before and after 3D models](https://github.com/crepzenstudio/toviform-vrm-avatar-kit/raw/refs/heads/main/preview.png)
+**[Watch the 26-second demo on YouTube](https://youtu.be/8FCEL5y70GU)** — four actual toy-style avatars, a natural-language outfit change, facial expressions and rigged motion, set to original instrumental music.
 
-**[Watch the 26-second demo on YouTube](https://youtu.be/Bd2nGAkoUFo)** — actual before/after shapes, a natural-language refinement and rigged motion.\n\nThe manifest records the files inside the downloadable v1.0 ZIP; this landing-page README may be updated independently.\n\n## Quick start
+[Reproduce the new demo's four looks](examples/demo-v2-recipes.md) using the unchanged v1.0 kit.
+
+The manifest records the files inside the downloadable v1.0 ZIP; this landing-page README may be updated independently.
+
+## Quick start
 
 - For a ready-to-use starter: open models/Base.blend or import models/Base.vrm into a compatible tool.
 - To customize: give this folder to your execution-capable AI agent. Ask it to read **source/AGENT.md** before changing anything.
-- Try: "Make this a calm virtual musician with side-swept black hair tied at the back, a charcoal open jacket, black knit, black trousers and boots. Keep it toy-like."
-- Then: "Keep his face, hair and proportions. Change the outfit to a cream collared shirt, navy trousers and white sneakers. Add round glasses."
-- The AI interprets your request; the builder exports new Blender and VRM files. The included Artist and Host are actual examples created in this workflow, not static concept renders.
+- Try: "Make a cute toy-style female avatar with a dark plum bob, peach hoodie, cream trousers and ivory sneakers. Keep her round friendly face."
+- Then: "Keep her face, hair and proportions. Change her outfit to deep teal overalls, dark trousers and round glasses; keep the ivory sneakers."
+- The AI interprets your request; the builder exports new Blender and VRM files. The kit includes the original Artist and Host examples; the new demo's Mika, MikaRemix, Poppy and Nico are reproducible with the linked recipes, not static concept renders.
 
 ## Requirements
 Blender 4.3.2 tested, Python 3, NumPy for validation. The free official VRM Add-on for Blender 4.10.8 archive is needed to build, export and independently validate VRM. Place the official release archive at dependencies/vrm.zip. SHA-256:
