@@ -8,9 +8,9 @@ A free, original toy-style avatar starter kit for creators who want to customize
 
 **[Free ToviForm Base 01 v1.0 kit](https://github.com/crepzenstudio/toviform-vrm-avatar-kit/releases/download/v1.0.0/ToviForm-Base01-v1.0.zip)** (editable Blender models, VRM, recipes, script source and QA). Unzip before using.
 
-![Actual models from the revised demo](ToviForm-Cover-v2.png)
+[![Actual models from the revised demo — watch on YouTube](ToviForm-Cover-v2.png)](https://youtu.be/8FCEL5y70GU)
 
-**[Watch the 26-second demo on YouTube](https://youtu.be/8FCEL5y70GU)** — four actual toy-style avatars, a natural-language outfit change, facial expressions and rigged motion, set to original instrumental music.
+**[▶ Watch the 26-second demo on YouTube](https://youtu.be/8FCEL5y70GU)** — four actual toy-style avatars, a natural-language outfit change, facial expressions and rigged motion, set to original instrumental music.
 
 [Reproduce the new demo's four looks](examples/demo-v2-recipes.md) using the unchanged v1.0 kit.
 
