@@ -1,0 +1,18 @@
+{
+  "name": "Base",
+  "colors": {
+    "skin": "#D99A70",
+    "hair": "#44313B",
+    "eyes": "#202C38",
+    "top": "#288E89",
+    "bottom": "#263D58",
+    "shoes": "#EFE5CB"
+  },
+  "shapes": {},
+  "modules": {
+    "hair": "sweep",
+    "outfit": "jacket",
+    "accessory": "none"
+  },
+  "fit": 0
+}

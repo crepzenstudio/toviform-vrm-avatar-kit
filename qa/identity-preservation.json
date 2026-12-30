@@ -1,0 +1,31 @@
+{
+  "identity_meshes": 23,
+  "max_coordinate_or_morph_delta": 0.0,
+  "per_mesh": {
+    "Head | editable blank": 0.0,
+    "Nose | sculpt": 0.0,
+    "Ear -1": 0.0,
+    "Ear inset -1": 0.0,
+    "Ear 1": 0.0,
+    "Ear inset 1": 0.0,
+    "Eye.L": 0.0,
+    "Eye glint.L": 0.0,
+    "Brow.L": 0.0,
+    "Eye.R": 0.0,
+    "Eye glint.R": 0.0,
+    "Brow.R": 0.0,
+    "Mouth | visemes": 0.0,
+    "Hair crop | scalp": 0.0,
+    "Hair | sculpted sweep 00": 0.0,
+    "Hair | sculpted sweep 01": 0.0,
+    "Hair | sculpted sweep 02": 0.0,
+    "Hair | sculpted sweep 03": 0.0,
+    "Hair | sculpted sweep 04": 0.0,
+    "Hair | sculpted sweep 05": 0.0,
+    "Hair | nape gather": 0.0,
+    "Hair | tie": 0.0,
+    "Hair | ponytail": 0.0
+  },
+  "rest_bones_exact": 21,
+  "note": "Geometry/expressions and rest transforms unchanged; outfit/accessory/footwear change."
+}

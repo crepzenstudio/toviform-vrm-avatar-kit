@@ -1,0 +1,327 @@
+{
+  "file": "Host.vrm",
+  "sha256": "07d3bcdf7a8ebd2af262e50d1891c813b44d874bf8b2a28616b6709547e275c1",
+  "mesh_count": 76,
+  "bone_count": 21,
+  "presets": [
+    "neutral",
+    "a",
+    "i",
+    "u",
+    "e",
+    "o",
+    "blink",
+    "blink_l",
+    "blink_r",
+    "joy",
+    "sorrow",
+    "angry",
+    "fun"
+  ],
+  "face_clearance": {
+    "neutral:0.0": {
+      "min_clearance_mm": 5.6785,
+      "max_clearance_mm": 9.6853,
+      "samples": 2843,
+      "penetration": false
+    },
+    "a:0.5": {
+      "min_clearance_mm": 5.3296,
+      "max_clearance_mm": 9.6853,
+      "samples": 2843,
+      "penetration": false
+    },
+    "a:1.0": {
+      "min_clearance_mm": 5.6077,
+      "max_clearance_mm": 9.6853,
+      "samples": 2843,
+      "penetration": false
+    },
+    "i:0.5": {
+      "min_clearance_mm": 5.6785,
+      "max_clearance_mm": 9.6853,
+      "samples": 2843,
+      "penetration": false
+    },
+    "i:1.0": {
+      "min_clearance_mm": 5.6785,
+      "max_clearance_mm": 9.6853,
+      "samples": 2843,
+      "penetration": false
+    },
+    "u:0.5": {
+      "min_clearance_mm": 5.5487,
+      "max_clearance_mm": 9.6853,
+      "samples": 2843,
+      "penetration": false
+    },
+    "u:1.0": {
+      "min_clearance_mm": 5.5244,
+      "max_clearance_mm": 9.6853,
+      "samples": 2843,
+      "penetration": false
+    },
+    "e:0.5": {
+      "min_clearance_mm": 5.3942,
+      "max_clearance_mm": 9.6853,
+      "samples": 2843,
+      "penetration": false
+    },
+    "e:1.0": {
+      "min_clearance_mm": 5.5419,
+      "max_clearance_mm": 9.6853,
+      "samples": 2843,
+      "penetration": false
+    },
+    "o:0.5": {
+      "min_clearance_mm": 5.3792,
+      "max_clearance_mm": 9.6853,
+      "samples": 2843,
+      "penetration": false
+    },
+    "o:1.0": {
+      "min_clearance_mm": 5.5532,
+      "max_clearance_mm": 9.6853,
+      "samples": 2843,
+      "penetration": false
+    },
+    "blink:0.5": {
+      "min_clearance_mm": 5.0768,
+      "max_clearance_mm": 9.6853,
+      "samples": 2843,
+      "penetration": false
+    },
+    "blink:1.0": {
+      "min_clearance_mm": 5.7056,
+      "max_clearance_mm": 9.6853,
+      "samples": 2843,
+      "penetration": false
+    },
+    "blink_l:0.5": {
+      "min_clearance_mm": 5.0768,
+      "max_clearance_mm": 9.6853,
+      "samples": 2843,
+      "penetration": false
+    },
+    "blink_l:1.0": {
+      "min_clearance_mm": 5.6785,
+      "max_clearance_mm": 9.6853,
+      "samples": 2843,
+      "penetration": false
+    },
+    "blink_r:0.5": {
+      "min_clearance_mm": 5.0768,
+      "max_clearance_mm": 9.6853,
+      "samples": 2843,
+      "penetration": false
+    },
+    "blink_r:1.0": {
+      "min_clearance_mm": 5.6786,
+      "max_clearance_mm": 9.6853,
+      "samples": 2843,
+      "penetration": false
+    },
+    "joy:0.5": {
+      "min_clearance_mm": 5.2089,
+      "max_clearance_mm": 9.5373,
+      "samples": 2843,
+      "penetration": false
+    },
+    "joy:1.0": {
+      "min_clearance_mm": 5.5244,
+      "max_clearance_mm": 9.6306,
+      "samples": 2843,
+      "penetration": false
+    },
+    "sorrow:0.5": {
+      "min_clearance_mm": 5.5052,
+      "max_clearance_mm": 9.5101,
+      "samples": 2843,
+      "penetration": false
+    },
+    "sorrow:1.0": {
+      "min_clearance_mm": 5.5349,
+      "max_clearance_mm": 9.5244,
+      "samples": 2843,
+      "penetration": false
+    },
+    "angry:0.5": {
+      "min_clearance_mm": 5.5526,
+      "max_clearance_mm": 9.65,
+      "samples": 2843,
+      "penetration": false
+    },
+    "angry:1.0": {
+      "min_clearance_mm": 5.4944,
+      "max_clearance_mm": 9.624,
+      "samples": 2843,
+      "penetration": false
+    },
+    "fun:0.5": {
+      "min_clearance_mm": 5.3676,
+      "max_clearance_mm": 9.4057,
+      "samples": 2843,
+      "penetration": false
+    },
+    "fun:1.0": {
+      "min_clearance_mm": 5.4882,
+      "max_clearance_mm": 9.6689,
+      "samples": 2843,
+      "penetration": false
+    }
+  },
+  "poses": {
+    "bind:0.0": {
+      "bounds": [
+        [
+          -0.8045278191566467,
+          -0.2386012077331543,
+          -0.0011034096824005246
+        ],
+        [
+          0.8045278787612915,
+          0.32433465123176575,
+          1.8422504663467407
+        ]
+      ],
+      "mesh_count": 76
+    },
+    "stand:0.0": {
+      "bounds": [
+        [
+          -0.49383777379989624,
+          -0.2386012077331543,
+          -0.0011034096824005246
+        ],
+        [
+          0.49383747577667236,
+          0.32433465123176575,
+          1.8422504663467407
+        ]
+      ],
+      "mesh_count": 76
+    },
+    "raise:0.0": {
+      "bounds": [
+        [
+          -0.49383777379989624,
+          -0.34900903701782227,
+          -0.0011034096824005246
+        ],
+        [
+          0.46293288469314575,
+          0.32433465123176575,
+          1.8422504663467407
+        ]
+      ],
+      "mesh_count": 76
+    },
+    "elbow:0.0": {
+      "bounds": [
+        [
+          -0.43854379653930664,
+          -0.3405148386955261,
+          -0.0011034096824005246
+        ],
+        [
+          0.4385438561439514,
+          0.32433465123176575,
+          1.8422504663467407
+        ]
+      ],
+      "mesh_count": 76
+    },
+    "waist:0.0": {
+      "bounds": [
+        [
+          -0.37265682220458984,
+          -0.532902717590332,
+          -0.0011034096824005246
+        ],
+        [
+          0.5815474390983582,
+          0.3151635527610779,
+          1.8422504663467407
+        ]
+      ],
+      "mesh_count": 76
+    },
+    "sit:0.0": {
+      "bounds": [
+        [
+          -0.5197055339813232,
+          -0.44834116101264954,
+          0.042385533452034
+        ],
+        [
+          0.5197056531906128,
+          0.28777456283569336,
+          1.6488412618637085
+        ]
+      ],
+      "mesh_count": 76
+    },
+    "walk:0.0": {
+      "bounds": [
+        [
+          -0.45013099908828735,
+          -0.3767741620540619,
+          -0.002163863740861416
+        ],
+        [
+          0.4676002264022827,
+          0.3283067047595978,
+          1.8162504434585571
+        ]
+      ],
+      "mesh_count": 76
+    },
+    "walk:0.25": {
+      "bounds": [
+        [
+          -0.4655415415763855,
+          -0.2386012077331543,
+          0.0001962101086974144
+        ],
+        [
+          0.5023415684700012,
+          0.32433465123176575,
+          1.8422504663467407
+        ]
+      ],
+      "mesh_count": 76
+    },
+    "walk:0.5": {
+      "bounds": [
+        [
+          -0.4676004648208618,
+          -0.3767739534378052,
+          -0.002163869561627507
+        ],
+        [
+          0.45013123750686646,
+          0.32830673456192017,
+          1.8162504434585571
+        ]
+      ],
+      "mesh_count": 76
+    },
+    "walk:0.75": {
+      "bounds": [
+        [
+          -0.5023415684700012,
+          -0.2386012077331543,
+          0.00019618903752416372
+        ],
+        [
+          0.4655416011810303,
+          0.32433465123176575,
+          1.8422504663467407
+        ]
+      ],
+      "mesh_count": 76
+    }
+  },
+  "face_penetration_conditions": 0,
+  "scope": "Mesh+edge midpoint against actual fitted head surface, 25 moderate morph conditions; sampled stress pose finite vertices; not full collision or runtime tracking QA."
+}
