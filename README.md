@@ -10,7 +10,7 @@ A free, original toy-style avatar starter kit for creators who want to customize
 
 ![Actual before and after 3D models](https://github.com/crepzenstudio/toviform-vrm-avatar-kit/raw/refs/heads/main/preview.png)
 
-## Quick start
+**[Watch the 26-second demo on YouTube](https://youtu.be/Bd2nGAkoUFo)** — actual before/after shapes, a natural-language refinement and rigged motion.\n\nThe manifest records the files inside the downloadable v1.0 ZIP; this landing-page README may be updated independently.\n\n## Quick start
 
 - For a ready-to-use starter: open models/Base.blend or import models/Base.vrm into a compatible tool.
 - To customize: give this folder to your execution-capable AI agent. Ask it to read **source/AGENT.md** before changing anything.
