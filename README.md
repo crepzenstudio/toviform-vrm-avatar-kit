@@ -14,6 +14,12 @@ A free, original toy-style avatar starter kit for creators who want to customize
 
 [Reproduce the new demo's four looks](examples/demo-v2-recipes.md) using the unchanged v1.0 kit.
 
+### Creation Lab — one avatar, two outfits
+
+[![Watch the Creation Lab outfit customization demonstration](https://i.ytimg.com/vi/60DP8Ccyk4M/mqdefault.jpg)](https://youtu.be/60DP8Ccyk4M)
+
+[Watch the 97-second Creation Lab walkthrough](https://youtu.be/60DP8Ccyk4M). Two actual derivatives, WinterExplorer and StudioExplorer, retain the same face, hair and rig while their clothing/accessories change. The recorded AI presenter explains independent reimport and structural checks, including the limits of glTF validation. This is a practical demonstration, not an unrestricted prompt-to-mesh service.
+
 The manifest records the files inside the downloadable v1.0 ZIP; this landing-page README may be updated independently.
 
 ## Quick start
